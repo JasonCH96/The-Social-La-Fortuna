@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowUpRight, MapPin, ShieldCheck, Snowflake, Wifi } from 'lucide-react';
 
-const bookingUrl = 'https://www.hostelworld.com/hostels/p/331420/the-social-fortuna/';
+const bookingUrl = 'https://hotels.cloudbeds.com/reservation/9BA3Uc';
 const stays = [
   { eyebrow: 'PRIVATE STAY', title: 'Private Rooms', copy: 'Thoughtfully designed rooms with plush beds, powerful air conditioning and the calm you want after a full day outside.', image: '/images/social-room.jpg' },
   { eyebrow: 'SHARED STAY', title: '6-Bed Social Dorm', copy: 'A comfortable shared room for travelers who want an easy place to meet, recharge and head back into La Fortuna.', image: '/images/social-detail.jpg' },
